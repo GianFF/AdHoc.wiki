@@ -1,4 +1,6 @@
 # Casos de uso
+
+<img src="https://github.com/GianFF/AdHoc/blob/casos_de_uso/app/assets/images/arquitectura/entrega_01.png" height="70%" width="120%"/>
  
 ### Registración
  
