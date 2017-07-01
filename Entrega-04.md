@@ -1,6 +1,6 @@
 # Casos de uso
 
-<img src="https://github.com/GianFF/AdHoc/blob/casos_de_uso/app/assets/images/arquitectura/entrega_04.png" height="50%" width="100%"/>
+<img src="https://github.com/GianFF/AdHoc/blob/casos_de_uso/app/assets/images/arquitectura/entrega_04.png" height="70%" width="120%"/>
  
 ### Generación de escritos (modificado)
  
