@@ -1,4 +1,6 @@
 # Casos de uso
+
+![](https://github.com/GianFF/AdHoc/blob/casos_de_uso/app/assets/images/arquitectura/entrega_04.png)
  
 ### Generación de escritos (modificado)
  
