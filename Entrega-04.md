@@ -3,11 +3,7 @@
 ### Generación de escritos (modificado)
  
 Ahora se pueden generar notificaciones, meros trámites, contestaciones de demandas
- 
-**Presentación de un escrito**
- 
-En la pestaña del escrito el abogado debe clickear el botón "Presentar escrito", una vez presentado el escrito no seguirá siendo editable.
- 
+
 **Clonación de escritos**
  
 En la pestaña del escrito el abogado debe clickear el botón "Copiar en base a" y seleccionar un escrito de la lista que aparecerá, esta acción copiara el contenido del escrito elegido en el que se está trabajando en este momento.
